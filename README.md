@@ -456,8 +456,8 @@ Tester emails and release notes are configured in the Fastlane lane. When a buil
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<marwan-gharib>/tech_nest.git
-cd tech_nest
+git clone https://github.com/marwan-gharib/tech-nest.git
+cd tech-nest
 ```
 
 ### 2. Install Dependencies
